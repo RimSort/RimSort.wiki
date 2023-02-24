@@ -38,3 +38,4 @@ Please discuss with maintainers first, but we are tracking features and issues r
 * The preferred Python formatter is: black (`pip3 install black`)
 * The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 * Type annotations should be added to function/method signatures
+* We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
