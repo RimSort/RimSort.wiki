@@ -38,4 +38,8 @@ Content to be added
 
 [You can add this to RimSort by right clicking the "Refresh" button:](https://user-images.githubusercontent.com/2766946/223575401-4484c7fb-9419-4dd9-8a00-3819c4bef965.webm)
 
-4. If you have RimSort Dynamic Query set as your external metadata source, the query will NOT run and unless you already have a database that is cached. You can find check for a cached database in `data/db_json_data.json`. RimSort will store your API key in plain text in your RimSort `settings.json` - make sure that you have appropriate permissions on this file.
+4. Change your "External Metadata Source" to RimSort Dynamic Query in Settings:
+
+![image](https://user-images.githubusercontent.com/2766946/223577138-fbd113e7-94ba-408e-b139-8a7dd878cc4a.png)
+
+5. If you have RimSort Dynamic Query set as your external metadata source, the query will NOT run and unless you already have a database that is cached. You can find check for a cached database in `data/db_json_data.json`. RimSort will store your API key in plain text in your RimSort `settings.json` - make sure that you have appropriate permissions on this file.
