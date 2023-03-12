@@ -27,6 +27,8 @@ You can install all configured submodules with the following command:
 
 OR
 
+On Linux, you need C++ compile tools, or on Windows, you need: https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
+
 Just run the included script: `python3 build_steamworkspy.py`
 
 #### Running the App
