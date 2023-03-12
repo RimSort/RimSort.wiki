@@ -25,6 +25,10 @@ You can install all configured submodules with the following command:
 
 `git submodule update --init --recursive`
 
+OR
+
+Just run the included script: `python3 build_steamworkspy.py`
+
 #### Running the App
 
 First, clone this repository to a local directory.
