@@ -17,6 +17,14 @@ You can install all of the above dependencies by executing the command at the pr
 
 `pip install -r requirements.txt`
 
+This project also depends on the following submodule:
+
+* [SteamworksPy] (https://github.com/philippj/SteamworksPy): for interactions with the local Steam client
+
+You can install all configured submodules with the following command:
+
+`git submodule update --init --recursive`
+
 #### Running the App
 
 First, clone this repository to a local directory.
