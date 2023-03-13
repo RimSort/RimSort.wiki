@@ -4,7 +4,7 @@
 
 RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/) library and packaged for Mac, Linux, and Windows.
 
-#### Prerequisites
+#### Setting up Python & dependencies
 
 * [Python](https://www.python.org/): programming language used to develop RimSort. Install version `3.9.6` if possible. You can do this by first installing [HomeBrew](https://docs.brew.sh/Installation) and then running `brew install python@3.9`.
 * [PyInstaller](https://pyinstaller.org/en/stable/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install PyInstaller==5.7.0`.
@@ -17,19 +17,28 @@ You can install all of the above dependencies by executing the command at the pr
 
 `pip install -r requirements.txt`
 
-This project also depends on the following submodule:
+#### Rimsort also depends on the following submodule:
 
-* [SteamworksPy] (https://github.com/philippj/SteamworksPy): for interactions with the local Steam client
+* [SteamworksPy](https://github.com/philippj/SteamworksPy): for interactions with the local Steam client
 
-You can install all configured submodules with the following command:
+* You can configure this submodule with the following command:
 
 `git submodule update --init --recursive`
 
-OR
 
-On Linux, you need C++ compile tools, or on Windows, you need: https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
+#### Alternatively, building SteamworksPy:
 
-Just run the included script: `python3 build_steamworkspy.py`
+Reference: https://philippj.github.io/SteamworksPy/
+
+* On Linux, you need `g++'. It worked right out of the box for me on Ubuntu.
+    * Just run the included script: `python3 build_steamworkspy.py`
+
+* On MacOS, this is not yet implemented. Please see the reference material above for manual instruction.
+
+* On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
+    * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
+    * From RimSort directory using CMD or PowerShell, execute `setup64.bat` (or `setup32.bat` if... for whatever reason...)
+    * Just run the included script: `python3 build_steamworkspy.py`
 
 #### Running the App
 
