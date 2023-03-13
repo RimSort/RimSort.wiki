@@ -28,7 +28,9 @@ RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/
 * For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`, which also needs to be copied to the project root.
     * Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release. 
 
-#### Building SteamworksPy:
+#### Building SteamworksPy from source:
+
+This is an _**OPTIONAL**_ step. You do not _**NEED**_ to do this - there are already pre-built binaries available for usage in-repo as well as in each platform's respective Release. Please do not attempt to commit/PR an update for these binaries without maintainer consent - these will not be approved otherwise.
 
 Reference: https://philippj.github.io/SteamworksPy/
 
