@@ -2,7 +2,12 @@
 
 #### Introduction
 
-RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/) library and packaged for Mac, Linux, and Windows.
+* RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/) module, as well as several others. RimSort packaged for Mac, Linux, and Windows.
+
+* RimSort also depends on the following submodule:
+    * [SteamworksPy](https://github.com/philippj/SteamworksPy): used for interactions with the local Steam client
+        * SteamworksPy is a python module built to interface directly with the [Steamworks API](https://partner.steamgames.com/doc/api)
+        * This allows certain interactions with the local Steam client to be initiated through the Steamworks API via Python (such as subscribing/unsubscribing to/from Steam mods via RimSort)
 
 #### Setting up Python & dependencies
 
@@ -18,9 +23,6 @@ RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/
     * `pip install -r requirements.txt`
 
 #### Using SteamworksPy binaries:
-
-* RimSort depends on the following submodule:
-    * [SteamworksPy](https://github.com/philippj/SteamworksPy): used for interactions with the local Steam client
 
 * You can configure this submodule with the following command:
     * `git submodule update --init --recursive`
