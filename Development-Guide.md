@@ -6,50 +6,51 @@ RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/
 
 #### Setting up Python & dependencies
 
-* [Python](https://www.python.org/): programming language used to develop RimSort. Install version `3.9.6` if possible. You can do this by first installing [HomeBrew](https://docs.brew.sh/Installation) and then running `brew install python@3.9`.
-* [PyInstaller](https://pyinstaller.org/en/stable/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install PyInstaller==5.7.0`.
-* [PySide2](https://pypi.org/project/PySide2/): GUI toolkit for building the application. Install version `5.15.2.1` if possible. You can do this by running `pip3 install PySide2==5.15.2.1`.
-* [steam](https://pypi.org/project/steam/): Steam module included to be used for the WebAPI calls in the "Dynamic Query" feature. You can do this by running `pip3 install steam`.
-* [toposort](https://pypi.org/project/toposort/): sort mods! Install version `1.9` if possible. You can do this by running `pip3 install toposort==1.9`.
-* [xmltodict](https://pypi.org/project/xmltodict/): parse RimWorld `xml` files. Install version `0.13.0` if possible. You can do this by running `pip3 install xmltodict==0.13.0`.
+* RimSort uses Python, and depends on several Python modules:
+    * [Python](https://www.python.org/): programming language used to develop RimSort. Install version `3.9.6` if possible. You can do this by first installing [HomeBrew](https://docs.brew.sh/Installation) and then running `brew install python@3.9`.
+    * [PyInstaller](https://pyinstaller.org/en/stable/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install PyInstaller==5.7.0`.
+    * [PySide2](https://pypi.org/project/PySide2/): GUI toolkit for building the application. Install version `5.15.2.1` if possible. You can do this by running `pip3 install PySide2==5.15.2.1`.
+    * [steam](https://pypi.org/project/steam/): Steam module included to be used for the WebAPI calls in the "Dynamic Query" feature. You can do this by running `pip3 install steam`.
+    * [toposort](https://pypi.org/project/toposort/): sort mods! Install version `1.9` if possible. You can do this by running `pip3 install toposort==1.9`.
+    * [xmltodict](https://pypi.org/project/xmltodict/): parse RimWorld `xml` files. Install version `0.13.0` if possible. You can do this by running `pip3 install xmltodict==0.13.0`.
 
-You can install all of the above dependencies by executing the command at the project root: 
+* You can install all of the above dependencies by executing the command at the project root: 
+    * `pip install -r requirements.txt`
 
-`pip install -r requirements.txt`
+#### Using SteamworksPy binaries:
 
-#### Rimsort also depends on the following submodule:
-
-* [SteamworksPy](https://github.com/philippj/SteamworksPy): for interactions with the local Steam client
+* RimSort depends on the following submodule:
+    * [SteamworksPy](https://github.com/philippj/SteamworksPy): used for interactions with the local Steam client
 
 * You can configure this submodule with the following command:
+    * `git submodule update --init --recursive`
 
-`git submodule update --init --recursive`
+* For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`, which also needs to be copied to the project root.
+    * Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release. 
 
-
-#### Alternatively, building SteamworksPy:
+#### Building SteamworksPy:
 
 Reference: https://philippj.github.io/SteamworksPy/
 
 * On Linux, you need `g++'. It worked right out of the box for me on Ubuntu.
     * Just run the included script: `python3 build_steamworkspy.py`
 
-* On MacOS, this is not yet implemented. Please see the reference material above for manual instruction.
+* On MacOS, this is not yet implemented in `build_steamworkspy.py`. Please see the reference material above for manual instruction.
 
 * On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
     * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
     * From RimSort directory using CMD or PowerShell, execute `build_swp_setup64.bat` (or `build_swp_setup32.bat` if... for whatever reason...)
     * Just run the included script: `python3 build_steamworkspy.py`
 
-#### Running the App
+#### Running RimSort from source
+1. Clone this repository to a local directory.
+2. Ensure you have completed the prerequisite steps above.
+3. From the project root, execute `python3 app.py`
 
-First, clone this repository to a local directory.
-Then, from the project root, execute `python3 app.py`
+#### Packaging RimSort
 
-#### Packaging the App
-
-First, clone this repository to a local directory.
-
-* Packaging with `pyinstaller`: 
+1. First, clone this repository to a local directory.
+2. Packaging with `pyinstaller`: 
     * From the project root, execute `pyinstaller app.spec app.py` - this will compile a binary release for your platform.
     * You can find the bundled application by navigating to `./dist/app.app`
 
@@ -64,4 +65,5 @@ Please discuss with maintainers first, but we are tracking features and issues r
 * The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 * Type annotations should be added to function/method signatures
 * We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
-    *  You can install all of the `types-*` packages needed to help ensure compliance with your contribution: `pip install -r mypy_types.txt`
+    *  You can install all of the `types-*` packages needed to help ensure compliance with your contribution:
+        * `pip install -r mypy_types.txt`
