@@ -37,7 +37,7 @@ Reference: https://philippj.github.io/SteamworksPy/
 
 * On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
     * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
-    * From RimSort directory using CMD or PowerShell, execute `setup64.bat` (or `setup32.bat` if... for whatever reason...)
+    * From RimSort directory using CMD or PowerShell, execute `build_swp_setup64.bat` (or `build_swp_setup32.bat` if... for whatever reason...)
     * Just run the included script: `python3 build_steamworkspy.py`
 
 #### Running the App
