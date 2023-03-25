@@ -28,6 +28,7 @@
     * `sudo port install python39 py39-pip py39-pyside2`
     * `sudo port select --set pip3 pip39`
     * `sudo port select --set python3 python39`
+    * `pip install -r requirements_darwin_arm64.txt`
 
 #### Using SteamworksPy binaries:
 
