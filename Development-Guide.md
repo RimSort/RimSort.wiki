@@ -11,7 +11,7 @@
         * Linux users need `g++` compiler (just get your distro's build tools - i.e. `build-essential`, etc)
         * MacOS users need Xcode command line tools
         * Windows users need to install VS build tools
-        * See 
+        * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
     * `python3 distribute.py`
     * This will build RimSort for your platform and output a "binary" in `dist`
 
