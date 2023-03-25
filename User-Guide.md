@@ -7,10 +7,18 @@ Content to be added
 ### Running the Executable
 
 #### Windows
+* Open `RimSort.exe`!
 
 #### MacOS
+* Open `RimSort.app`!
+* Mac users should keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
+    * This can cause issues when trying to run RimSort (or execute dependent libs)!
+    * You can circumvent this issue by using `xattr` command to manually whitelist:
+        * `xattr -d com.apple.quarantine RimSort.app`
+        * `xattr -d com.apple.quarantine libsteam_api.dylib`
 
 #### Linux
+* Run `./RimSort`
 
 ### Alternatives
 
