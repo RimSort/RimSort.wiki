@@ -1,8 +1,21 @@
 ## Development
 
+### Quick Start
+
 #### Introduction
 
 * RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/) module, as well as several others. RimSort packaged for Mac, Linux, and Windows.
+
+* For a (mostly automated) experience building RimSort, please execute the provided script:
+    * Prerequisites:
+        * Linux users need `g++` compiler (just get your distro's build tools - i.e. `build-essential`, etc)
+        * MacOS users need Xcode command line tools
+        * Windows users need to install VS build tools
+        * See 
+    * `python3 distribute.py`
+    * This will build RimSort for your platform and output a "binary" in `dist`
+
+### Manually building
 
 * RimSort also depends on the following submodules (run `git submodule update --init --recursive` to initiate/update):
     * [steamfiles](https://github.com/twstagg/steamfiles): used to parse Steam client acf/appinfo/manifest information
