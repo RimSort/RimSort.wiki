@@ -24,11 +24,17 @@
 * You can install all of the above dependencies by executing the command at the project root: 
     * `pip install -r requirements.txt`
 
-* If you are using a Mac with an Apple M1/M2 CPU, PySide2 is not supported for arm64 upstream yet. Consider the following:
+* If you are using a Mac with an Apple M1/M2 CPU, PySide2 is not supported for arm64 upstream yet. The following instructions also work for i386, if you would rather use MacPorts over Homebrew or another method. Consider the following:
     * `sudo port install python39 py39-pip py39-pyside2`
     * `sudo port select --set pip3 pip39`
     * `sudo port select --set python3 python39`
     * `pip install -r requirements_darwin_arm64.txt`
+
+* Mac users should also keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
+    * This can cause issues when trying to run RimSort (or execute dependent libs)!
+    * You can circumvent this issue by using `xattr` command to manually whitelist:
+        * `xattr -d com.apple.quarantine RimSort.app`
+        * `xattr -d com.apple.quarantine libsteam_api.dylib`
 
 #### Setting up steamfiles module
 
