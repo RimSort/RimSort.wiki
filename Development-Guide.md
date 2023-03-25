@@ -24,6 +24,11 @@
 * You can install all of the above dependencies by executing the command at the project root: 
     * `pip install -r requirements.txt`
 
+* If you are using a Mac with an Apple M1/M2 CPU, PySide2 is not supported for arm64 upstream yet. Consider the following:
+    * `sudo port install python39 py39-pip py39-pyside2`
+    * `sudo port select --set pip3 pip39`
+    * `sudo port select --set python3 python39`
+
 #### Using SteamworksPy binaries:
 
 * You can configure this submodule with the following command:
@@ -41,7 +46,8 @@ Reference: https://philippj.github.io/SteamworksPy/
 * On Linux, you need `g++'. It worked right out of the box for me on Ubuntu.
     * Just run the included script: `python3 build_steamworkspy.py`
 
-* On MacOS, this is not yet implemented in `build_steamworkspy.py`. Please see the reference material above for manual instruction.
+* On MacOS, you need Xcode command line tools. Then, you can compile directly with the script (without a full Xcode install):
+    * Just run the included script: `python3 build_steamworkspy.py`
 
 * On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
     * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
