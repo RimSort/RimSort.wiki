@@ -76,6 +76,7 @@ Reference: https://philippj.github.io/SteamworksPy/
 
 * On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
     * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
+        * When you run the downloaded executable, it updates and runs the Visual Studio Installer. To install only the tools you need for C++ development, select the "Desktop development with C++" workload. Alternatively, just install VS Community 2022 with the standard loadset.
     * From RimSort directory using CMD or PowerShell, execute `build_swp_setup64.bat` (or `build_swp_setup32.bat` if... for whatever reason...)
     * Just run the included script: `python3 build_steamworkspy.py`
 
