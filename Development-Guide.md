@@ -83,14 +83,14 @@ Reference: https://philippj.github.io/SteamworksPy/
 #### Running RimSort from source
 1. Clone this repository to a local directory.
 2. Ensure you have completed the prerequisite steps above.
-3. From the project root, execute `python3 app.py`
+3. From the project root, execute `python3 RimSort.py`
 
 #### Packaging RimSort
 
 1. First, clone this repository to a local directory.
 2. Packaging with `pyinstaller`: 
-    * From the project root, execute `pyinstaller app.spec app.py` - this will compile a binary release for your platform.
-    * You can find the bundled application by navigating to `./dist/app.app`
+    * From the project root, execute `pyinstaller platform_SYSTEM.spec` where `SYSTEM` is your platform - this will compile a binary release for your platform.
+    * You can find the bundled application by navigating to `./dist/`
 
 #### Developing Features
 
