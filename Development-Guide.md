@@ -105,3 +105,7 @@ Please discuss with maintainers first, but we are tracking features and issues r
 * We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
     *  You can install all of the `types-*` packages needed to help ensure compliance with your contribution:
         * `pip install -r mypy_types.txt`
+
+#### Misc information
+
+* On MacOS, to see open sockets, use: `netstat -anvp tcp | awk 'NR<3 || /LISTEN/'`
