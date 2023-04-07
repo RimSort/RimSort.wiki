@@ -4,7 +4,7 @@
 
 #### Introduction
 
-* RimSort is built in Python using the [PySide2](https://pypi.org/project/PySide2/) module, as well as several others. RimSort packaged for Mac, Linux, and Windows.
+* RimSort is built in Python using the [PySide6](https://pypi.org/project/PySide6/) module, as well as several others. RimSort packaged for Mac, Linux, and Windows.
 
 * For a (mostly automated) experience building RimSort, please execute the provided script:
     * Prerequisites:
@@ -13,7 +13,7 @@
         * Windows users need to install VS build tools
         * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
     * Run `python3 distribute.py`
-        * This will build RimSort for your platform and output a "binary" in `dist`
+        * This will build RimSort for your platform and output a build for your platform.
 
 ### Manually building
 
@@ -28,8 +28,8 @@
 * RimSort uses Python, and depends on several Python modules:
     * [Python](https://www.python.org/): programming language used to develop RimSort. Install version `3.9.6` if possible. You can do this by first installing [HomeBrew](https://docs.brew.sh/Installation) and then running `brew install python@3.9`.
     * [natsort](https://pypi.org/project/natsort/): used for "naturally sorting" lists of folders
-    * [PyInstaller](https://pyinstaller.org/en/stable/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install PyInstaller==5.7.0`.
-    * [PySide2](https://pypi.org/project/PySide2/): GUI toolkit for building the application. Install version `5.15.2.1` if possible. You can do this by running `pip3 install PySide2==5.15.2.1`.
+    * [Nuitka](https://nuitka.net/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install nuitka==1.5.5`.
+    * [PySide6](https://pypi.org/project/PySide6/): GUI toolkit for building the application. Install version `5.15.2.1` if possible. You can do this by running `pip3 install PySide6==6.4.3`.
     * [steam](https://pypi.org/project/steam/): Steam module included to be used for the WebAPI calls in the "Dynamic Query" feature. You can do this by running `pip3 install steam`.
     * [toposort](https://pypi.org/project/toposort/): sort mods! Install version `1.9` if possible. You can do this by running `pip3 install toposort==1.9`.
     * [xmltodict](https://pypi.org/project/xmltodict/): parse RimWorld `xml` files. Install version `0.13.0` if possible. You can do this by running `pip3 install xmltodict==0.13.0`.
@@ -37,11 +37,9 @@
 * You can install all of the above dependencies by executing the command at the project root: 
     * `pip install -r requirements.txt`
 
-* If you are using a Mac with an Apple M1/M2 CPU, PySide2 is not supported for arm64 upstream yet. The following instructions also work for i386, if you would rather use MacPorts over Homebrew or another method. Consider the following:
-    * `sudo port install python39 py39-pip py39-pyside2`
+* If you are using a Mac with an Apple M1/M2 CPU, the following instructions also work for i386, if you would rather use MacPorts over Homebrew or another method. Consider the following:
     * `sudo port select --set pip3 pip39`
     * `sudo port select --set python3 python39`
-    * `pip install -r requirements_darwin_arm64.txt`
 
 * Mac users should also keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
     * This can cause issues when trying to run RimSort (or execute dependent libs)!
@@ -59,7 +57,7 @@
 * You can configure this submodule with the following command:
     * `git submodule update --init --recursive`
 
-* For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`, which also needs to be copied to the project root.
+* For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`, which also needs to be copied/symlinked to the project root.
     * Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release. 
 
 #### Building SteamworksPy from source:
@@ -88,9 +86,9 @@ Reference: https://philippj.github.io/SteamworksPy/
 #### Packaging RimSort
 
 1. First, clone this repository to a local directory.
-2. Packaging with `pyinstaller`: 
-    * From the project root, execute `pyinstaller platform_SYSTEM.spec` where `SYSTEM` is your platform - this will compile a binary release for your platform.
-    * You can find the bundled application by navigating to `./dist/`
+2. Packaging with `nuitka`:
+    - Follow the prerequisite setup instructions, and then run `python distribute.py`
+    - Alternatively, see the commands used by platform in the aforementioned script. 
 
 #### Developing Features
 
