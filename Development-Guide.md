@@ -12,8 +12,8 @@
         * MacOS users need Xcode command line tools
         * Windows users need to install VS build tools
         * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
-    * Run `python3 distribute.py`
-        * This will build RimSort for your platform and output a build for your platform.
+    * Run `python3 setup.py`
+        * This will build RimSort for your platform and output a build for your platform (Including all requirements and submodules)
 
 ### Manually building
 
@@ -49,16 +49,20 @@
 
 #### Setting up steamfiles module
 
-* You can setup this module using the provided script:
-    * `python3 build_steamfiles.py`
+* You can setup this module using the following commands:
+    * `cd steamfiles`
+    * `pip install -r requirements.txt`
 
 #### Using SteamworksPy binaries:
 
-* You can configure this submodule with the following command:
-    * `git submodule update --init --recursive`
+* You can setup this module using the following commands:
+    * `cd SteamworksPy`
+    * `pip install -r requirements.txt`
 
-* For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`, which also needs to be copied/symlinked to the project root.
-    * Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release. 
+* For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`.
+    * Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release.
+    * On Linux, you will want to copy `SteamworksPy_*.so` (where * is your CPU) to `SteamworksPy.so`
+    * On MacOS, you will want to copy `SteamworksPy_*.dylib` (where * is your CPU) to `SteamworksPy.dylib`
 
 #### Building SteamworksPy from source:
 
@@ -67,16 +71,18 @@ This is an _**OPTIONAL**_ step. You do not _**NEED**_ to do this - there are alr
 Reference: https://philippj.github.io/SteamworksPy/
 
 * On Linux, you need `g++'. It worked right out of the box for me on Ubuntu.
-    * Just run the included script: `python3 build_steamworkspy.py`
+    * Just run the included script: `python3 distribute.py`
+        * OR see the commands I use to compile it automatically using the script
 
 * On MacOS, you need Xcode command line tools. Then, you can compile directly with the script (without a full Xcode install):
-    * Just run the included script: `python3 build_steamworkspy.py`
+    * Just run the included script: `python3 distribute.py`
+        * OR see the commands I use to compile it automatically using the script
 
 * On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
     * https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
         * When you run the downloaded executable, it updates and runs the Visual Studio Installer. To install only the tools you need for C++ development, select the "Desktop development with C++" workload. Alternatively, just install VS Community 2022 with the standard loadset.
-    * From RimSort directory using CMD or PowerShell, execute `build_swp_setup64.bat` (or `build_swp_setup32.bat` if... for whatever reason...)
-    * Just run the included script: `python3 build_steamworkspy.py`
+        * Just run the included script: `python3 distribute.py`
+            * OR see the commands I use to compile it automatically using the script
 
 #### Running RimSort from source
 1. Clone this repository to a local directory.
