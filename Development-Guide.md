@@ -28,7 +28,9 @@
 * RimSort uses Python, and depends on several Python modules:
     * [Python](https://www.python.org/): programming language used to develop RimSort. Install version `3.9.6` if possible. You can do this by first installing [HomeBrew](https://docs.brew.sh/Installation) and then running `brew install python@3.9`.
     * [natsort](https://pypi.org/project/natsort/): used for "naturally sorting" lists of folders
-    * [Nuitka](https://nuitka.net/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install nuitka==1.5.5`.
+    * [Nuitka](https://nuitka.net/): packages application for distribution. Install version `5.7.0` if possible. You can do this by running `pip3 install nuitka`.
+        * [This issue](https://github.com/Nuitka/Nuitka/issues/2154) was fixed in Nuitka 1.6
+            * At this time (04/09/2023) you can install with nuitka factory using `pip install -U --force-reinstall "https://github.com/Nuitka/Nuitka/archive/factory.zip"`
     * [PySide6](https://pypi.org/project/PySide6/): GUI toolkit for building the application. Install version `5.15.2.1` if possible. You can do this by running `pip3 install PySide6==6.4.3`.
     * [steam](https://pypi.org/project/steam/): Steam module included to be used for the WebAPI calls in the "Dynamic Query" feature. You can do this by running `pip3 install steam`.
     * [toposort](https://pypi.org/project/toposort/): sort mods! Install version `1.9` if possible. You can do this by running `pip3 install toposort==1.9`.
