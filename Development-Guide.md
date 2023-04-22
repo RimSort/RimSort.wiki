@@ -12,7 +12,7 @@
         * MacOS users need Xcode command line tools
         * Windows users need to install VS build tools
         * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
-    * Run `python3 setup.py`
+    * Run `python3 distribute.py`
         * This will build RimSort for your platform and output a build for your platform (Including all requirements and submodules)
 
 ### Manually building
