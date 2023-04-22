@@ -109,8 +109,9 @@ Please discuss with maintainers first, but we are tracking features and issues r
 * The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 * Type annotations should be added to function/method signatures
 * We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
-    *  You can install all of the `types-*` packages needed to help ensure compliance with your contribution:
-        * `pip install -r mypy_types.txt`
+    * Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VSCode/VSCodium!
+* For quick setup, you can install some of the dependencies described above to automate your development:
+    * `pip install -r requirements_develop.txt`
 
 #### Misc information
 
