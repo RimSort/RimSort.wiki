@@ -86,6 +86,10 @@ Reference: https://philippj.github.io/SteamworksPy/
         * Just run the included script: `python3 distribute.py`
             * OR see the commands I use to compile it automatically using the script
 
+#### Texture optimization (todds)
+* RimSort uses [todds](https://github.com/joseasoler/todds) as a dependency for texture optimization. It is shipped with RimSort, archived into the binary releases. If you are building/running from source, you will want to place a todds binary at `./todds/todds` (for Linux/Mac) OR `.\todds\todds.exe` (for Windows)
+* You can run `distribute.py` and this is automatically taken care of you if you are building on a supported platform
+
 #### Running RimSort from source
 1. Clone this repository to a local directory.
 2. Ensure you have completed the prerequisite steps above.
