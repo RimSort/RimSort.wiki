@@ -117,6 +117,7 @@ Please discuss with maintainers first, but we are tracking features and issues r
     * Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VSCode/VSCodium!
 * Autoflake is also really nice!
     * Grab [this extension](https://open-vsx.org/extension/mikoz/autoflake-extension) for VSCode/VSCodium
+    * Set it up like such: https://stackoverflow.com/a/67941822
 * For quick setup, you can install some of the dependencies described above to automate your development:
     * `pip install -r requirements_develop.txt`
 
