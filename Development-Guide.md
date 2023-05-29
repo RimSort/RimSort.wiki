@@ -115,6 +115,8 @@ Please discuss with maintainers first, but we are tracking features and issues r
 * Type annotations should be added to function/method signatures
 * We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
     * Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VSCode/VSCodium!
+* Autoflake is also really nice!
+    * Grab [this extension](https://open-vsx.org/extension/mikoz/autoflake-extension) for VSCode/VSCodium
 * For quick setup, you can install some of the dependencies described above to automate your development:
     * `pip install -r requirements_develop.txt`
 
