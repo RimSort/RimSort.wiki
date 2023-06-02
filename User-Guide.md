@@ -1,5 +1,3 @@
-Content to be added
-
 # Running RimSort
 
 ## Downloading a Release
