@@ -8,10 +8,14 @@
 
 * For a (mostly automated) experience building RimSort, please execute the provided script:
     * Prerequisites:
-        * Linux users need `g++` compiler (just get your distro's build tools - i.e. `build-essential`, etc)
+        * Linux users need to Run `sudo apt install git g++ python3 python3-pip build-essential`
         * MacOS users need Xcode command line tools
         * Windows users need to install VS build tools
         * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
+    * Run `git clone https://github.com/RimSort/RimSort/`
+        * This will Clone Repository
+    * Run `cd RimSort`
+        * This will Open Source Directory
     * Run `python3 distribute.py`
         * This will build RimSort for your platform and output a build for your platform (Including all requirements and submodules)
 
