@@ -1,4 +1,4 @@
-## Development Guide
+## Development
 
 ### Quick Start
 
@@ -8,14 +8,10 @@
 
 * For a (mostly automated) experience building RimSort, please execute the provided script:
     * Prerequisites:
-        * Linux users need to Run `sudo apt install git g++ python3 python3-pip build-essential`
+        * Linux users need `g++` compiler (just get your distro's build tools - i.e. `build-essential`, etc)
         * MacOS users need Xcode command line tools
         * Windows users need to install VS build tools
         * See [Building SteamworksPy from Source](https://github.com/oceancabbage/RimSort/wiki/Development-Guide#building-steamworkspy-from-source) for supplemental information regarding this.
-    * Run `git clone https://github.com/RimSort/RimSort/`
-        * This will Clone Repository
-    * Run `cd RimSort`
-        * This will Open Source Directory
     * Run `python3 distribute.py`
         * This will build RimSort for your platform and output a build for your platform (Including all requirements and submodules)
 
@@ -92,7 +88,7 @@ Reference: https://philippj.github.io/SteamworksPy/
 
 #### Texture optimization (todds)
 * RimSort uses [todds](https://github.com/joseasoler/todds) as a dependency for texture optimization. It is shipped with RimSort, archived into the binary releases. If you are building/running from source, you will want to place a todds binary at `./todds/todds` (for Linux/Mac) OR `.\todds\todds.exe` (for Windows)
-* You can run `distribute.py` and this is automatically taken care of you if you are building on a supported platform
+* You can run `distribute.py` and this is automatically taken care of if you are building on a supported platform
     * You need to enable this first. Edit the script and remove the comment for string `build_steamworkspy()`
 
 #### Running RimSort from source
@@ -101,30 +97,15 @@ Reference: https://philippj.github.io/SteamworksPy/
 3. From the project root, execute `python3 RimSort.py`
 
 #### Packaging RimSort
-
 1. First, clone this repository to a local directory.
 2. Packaging with `nuitka`:
     - Follow the prerequisite setup instructions, and then run `python distribute.py`
     - Alternatively, see the commands used by platform in the aforementioned script. 
 
-### Contributor Guidelines
-
-1) Please submit Pull Requests which contain feature specific changes only. I do not want PRs that lump multiple changes into one thing. I appreciate initiative but we need to do this so we can be more selective in discussion. This is a requirement, and deviation will cause PR to be closed. We always code review before PR merges! PRs need to be made AFTER all guidelines are met. Its OK if we miss some stuff because we can catch it in review, but we need to be proactive with docstrings, code formatting, etc.
-
-2) There are Github Issue templates available on RimSort repository. Bug Reports and Feature Requests are to be submitted there, and if there is consensus on request, it will become an "Implement ...." Issue. Please do not deviate from template and allow maintainers to modify Issue to include relevant tasks and title information once consensus is reached.
-    - Consensus = consensus between maintainers. That being said, we rely on your feedback, so you will have a say.
-    - You are also welcome to fork this repository and make whatever changes you deem fit privately.
-
-3) ALL PRs need to have a corresponding Issue and/or Issue sub-task(s) to reference. This is for transparency and overall will help anybody else helping to keep track of things. 
-    - Anybody can contribute to RimSort. That being said, we are a community and these guidelines will help encourage and enforce consistency with RimSort growth.
-    - Maintainer or not - you do not have to be a maintainer to submit PR! Feel free to work from a fork or something if that's how you roll.
-
 #### Developing Features
-
-Please discuss with maintainers first by submitting a Feature Request, or discussing with us in Discord. We are tracking features and issues related to RimSort in the Github repo's "Issues" tab
+Please make sure if you have any feature request to check if there is already something planned. We are tracking features and issues related to RimSort in the Github repo's "Issues" tab. If it is not already in the issues tab you can discuss this with maintainers first through the RimSort discord server. 
 
 #### Misc Coding Style
-
 * The preferred Python formatter is: black (`pip3 install black`)
     * Here is a nice little article for VSCode: https://dev.to/adamlombard/how-to-use-the-black-python-code-formatter-in-vscode-3lo0
 * The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
@@ -138,5 +119,4 @@ Please discuss with maintainers first by submitting a Feature Request, or discus
     * `pip install -r requirements_develop.txt`
 
 #### Misc information
-
 * On MacOS, to see open sockets, use: `netstat -anvp tcp | awk 'NR<3 || /LISTEN/'`
