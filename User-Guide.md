@@ -105,7 +105,7 @@ Please review the following sections describing each mode, and why it is useful:
 ##### No local data "Include" mode
 * Can optionally lookup & append DLC dependency data via SteamWorks API calls, subsequent to DB creation & WebAPI passes.
 * Produces accurate, "semi-complete" DB by looking up all available PublishedFileIds via WebAPI, instead of being supplied PublishedFileIds. Uses additional queries to lookup WebAPI metadata for a complete list of PublishedFileIds supplied from ALL available PublishedFileIDs (mods) it can find via Steam WebAPI.
-* When used, DB Builder does _not_ include metadata from local mods. Resultant DB contains metadata from locally available mods. This means no packageIds!
+* When used, DB Builder does _not_ include metadata from local mods. Resultant DB contains _no metadata_ from locally available mods. This means no packageIds!
     * Does not use metadata from locally available mods, and instead looks up PublishedFileIds by scraping Steam WebAPI.
     * You can create DB this way without any mods downloaded, and update local metadata to entries in the list via subsequent "All Mods" queries.
 
