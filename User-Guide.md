@@ -156,6 +156,6 @@ This is used to download/upload a Steam Workshop Database (steamDB.json) or a Co
 
 4. Once you are satisfied with the changes you made to your database, you can share it via the built-in functions for your respective database.
 * Cloning a database for use with RimSort:
-    * [download database](https://github.com/RimSort/RimSort/assets/2766946/2c236e00-d963-4831-93e7-3effb10c6b5e)
+[download database](https://github.com/RimSort/RimSort/assets/2766946/2c236e00-d963-4831-93e7-3effb10c6b5e)
 * Uploading a database (Write access to a repository is required for you to be able to upload):
-    * [upload database](https://github.com/RimSort/RimSort/assets/2766946/60ced0ef-adba-436f-8fbc-e593a236e389)
+[upload database](https://github.com/RimSort/RimSort/assets/2766946/60ced0ef-adba-436f-8fbc-e593a236e389)
