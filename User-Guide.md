@@ -25,7 +25,7 @@ This is an open-source project so feel free to build it yourself! Check out the 
 ### Using RimSort
 RimSort by default will prompt you to configure game configuration paths. Outside of that, there is a default settings applied and you are free to configure as you like from the Settings Panel
 
-### Actions panel
+#### Actions panel
 Here you can find general purpose options to interact with RimWorld game, its mod lists, as well as accessing things like Steam Workshop or todds texture optimizer from within RimSort.
 
 #### "Game configuration" panel
