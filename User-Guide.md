@@ -8,7 +8,14 @@ This is an open-source project so feel free to build it yourself! Check out the 
 #### Windows
 * Run the executable: `RimSort.exe`
 
+RimSort preview for Windows users
+<img alt="Windowspreview" src="https://github.com/RimSort/RimSort/assets/102756485/70760cb8-3916-46bf-9f2a-7165c993d59d">
+
 #### MacOS
+
+RimSort preview for Mac users
+<img alt="Macpreview" src="https://github.com/RimSort/RimSort/assets/102756485/e8a68314-c0f9-41f8-858b-743a8f396139">
+
 * Open the app bundle: `RimSort.app`
     * Mac users should keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
         * This can cause issues when trying to run RimSort (or execute dependent libs)!
@@ -19,6 +26,12 @@ This is an open-source project so feel free to build it yourself! Check out the 
     * Don't enable watchdog when running the `i386` build through Rosetta 2.
         * You should honestly just use the provided `arm` build as of August 2023 - courtesy of @jefferyharrell
     * todds texture tool also does not currently (as of May 2023) support Mac M1/M2 arm64 CPU. It is not included in RimSort.
+
+#### Linux
+
+RimSort preview for Linux users 
+
+<img alt="Linuxpreview" src="https://github.com/RimSort/RimSort/assets/102756485/d26577e4-d488-406b-b9a2-dc2eeea8de25">
 
 #### Linux
 * Run the executable: `./RimSort`
