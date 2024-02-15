@@ -16,7 +16,7 @@
                 * i386 utilizes a self-hosted MacOS Mojave 10.14.6 Github Actions runner
                 * arm utilizes a self-hosted MacOS Ventura 13.5.1 Github Actions runner
             * For Windows, we utilize a self-hosted Windows 10 LTSC IoT 21h2 Github Actions runner
-    * Install the latest version Python 3.9 for your platform from https://python.org/
+    * Install the latest version Python 3.11 for your platform from https://python.org/
 * For a (mostly automated) experience building RimSort, please execute the provided script:
     * Run `python distribute.py`
         * This will build RimSort for your platform and output a build for your platform (Including all requirements and submodules)
@@ -127,3 +127,18 @@ Please make sure if you have any feature request to check if there is already so
 
 #### Misc information
 * On MacOS, to see open sockets, use: `netstat -anvp tcp | awk 'NR<3 || /LISTEN/'`
+
+#### all commands Used in order depending on system you may have to replace "python" with "python3" in below commands 
+* Install git and python 3.11
+* git clone https://github.com/RimSort/RimSort.git
+* cd RimSort
+* python -m pip install virtualenv
+* python -m venv .
+* python -m pip install -r requirements.txt
+* python -m pip install -r requirements_develop.txt
+* python distribute.py
+#### once complete build will be generated in build folder
+#### if u dont want to run RimSort from source for development purpose
+#### From inside the RimSort project root, execute
+* python -m app
+ 
