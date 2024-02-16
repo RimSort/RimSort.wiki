@@ -129,7 +129,7 @@ Please make sure if you have any feature request to check if there is already so
 * On MacOS, to see open sockets, use: `netstat -anvp tcp | awk 'NR<3 || /LISTEN/'`
 
 #### all commands Used in order depending on system you may have to replace "python" with "python3" in below commands 
-* Install git and python 3.11
+#### make sure you have "git" and "python 3.11" Installed
 * git clone https://github.com/RimSort/RimSort.git
 * cd RimSort
 * python -m pip install virtualenv
@@ -138,7 +138,6 @@ Please make sure if you have any feature request to check if there is already so
 * python -m pip install -r requirements_develop.txt
 * python distribute.py
 #### once complete build will be generated in build folder
-#### if u dont want to run RimSort from source for development purpose
-#### From inside the RimSort project root, execute
+#### To run RimSort from source for development purpose after distribute.py is completed From inside the RimSort project root, execute
 * python -m app
  
