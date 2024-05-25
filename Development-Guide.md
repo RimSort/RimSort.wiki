@@ -131,7 +131,9 @@ Execute: `python -c "from distribute import build_steamworkspy; build_steamworks
 
 ### Versioning and Releases
 
-We utilize automated semantic versioning based on a [GitHub action](https://github.com/PaulHatch/semantic-version/tree/v5.4.0/). This action will auto-increment the version based on keywords in commit messages, tags, and commits in general. The process is utilized by both the release and auto-build pipelines. \*\*Manual overrides using tags should be formatted with `v` as the prefix and follow the release format, e.g. `v1.1.1`.
+We utilize automated semantic versioning based on a [GitHub action](https://github.com/PaulHatch/semantic-version/tree/v5.4.0/). This action will auto-increment the version based on keywords in commit messages, tags, and commits in general. The process is utilized by both the release and auto-build pipelines.
+
+**Manual overrides using tags should be formatted with `v` as the prefix and follow the release format, e.g. `v1.1.1`.**
 
 **SemVer will only monitor changes in specific directories for purposes of implicit types.** This is to ensure that changes to the repository that are irrelevant to the function of the code don't change the app version.
 
