@@ -184,15 +184,14 @@ Please ensure if you have any feature request to check if there is already somet
 
 ### Misc Coding Style
 
-- The preferred Python formatter is: black (`pip install black`)
-  - Here is a nice little article for [VSCode](https://dev.to/adamlombard/how-to-use-the-black-python-code-formatter-in-vscode-3lo0)
+- The preferred Python formatter is: [ruff](https://docs.astral.sh/ruff/) (`pip install ruff`)
+  - Here is the Ruff extension for [VSCode](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)
+  - Note that Ruff replaces autosort, flake8 as well as black. If you have these make sure to disable them to prevent conflicts.
 - The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
-- Type annotations should be added to function/method signatures
+- Type annotations should be added to function/method signatures. 
+  - Use Python 3.10+ standards. (Avoid importing Typing. [Pep604](https://peps.python.org/pep-0604/) instead of Optional)
 - We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
   - Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VSCode/VSCodium!
-- Autoflake is also really nice!
-  - Grab [this extension](https://open-vsx.org/extension/mikoz/autoflake-extension) for VSCode/VSCodium
-  - Set it up like such: [Stack Overflow](https://stackoverflow.com/a/67941822)
 - For quick setup, you can install some of the dependencies described above to automate your development:
   - `pip install -r requirements_develop.txt`
 - VSCode workspace settings are included
