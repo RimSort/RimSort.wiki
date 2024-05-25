@@ -15,12 +15,12 @@
 
 - Prerequisites:
   - Run an OS that PySide6 supports
-    - Example "minimmum requirements":
+    - Example "minimum requirements":
       - For our Linux builds, we target Ubuntu 22.04 and Ubuntu 24.04.
-      - For our MacOS builds:
+      - For our macOS builds:
         - i386 utilizes GitHub's macos-13 runner
         - arm utilizes GitHub's macos-latest (macos-14 at the time of writing) runner
-      - For Windows, we utilize Github's windows-latest (Windows 2022 at the time of writing) runner
+      - For Windows, we utilize GitHub's windows-latest (Windows 2022 at the time of writing) runner
   - Install the latest version of [Python](https://python.org/) 3.11 for your platform. (CPython recommended)
 - For a (mostly automated) experience building RimSort, please execute the provided script:
   - Run `python distribute.py`
@@ -53,14 +53,14 @@
 
 - There are **steamfiles** and **SteamworksPy** dependencies can't be installed with just requirements.txt for various reasons
 
-  - See their respective sections for information on how to set them up. Alternatively, use `distribute.py` to do so automatically. By default the script will build RimSort, but it can be configured to enable or disable various steps including building. See `python distribute.py --help` for more info.
+  - See their respective sections for information on how to set them up. Alternatively, use `distribute.py` to do so automatically. By default, the script will build RimSort, but it can be configured to enable or disable various steps including building. See `python distribute.py --help` for more info.
 
 - If you are using a Mac with an Apple M1/M2 CPU, the following instructions also work for i386, if you would rather use MacPorts over Homebrew or another method. Consider the following:
 
   - `sudo port select --set pip3 pip39`
   - `sudo port select --set python python9`
 
-- Mac users should also keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
+- Mac users should also keep in mind that Apple has its own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
   - This can cause issues when trying to run RimSort (or execute dependent libs)!
   - You can circumvent this issue by using `xattr` command to manually whitelist:
     - `xattr -d com.apple.quarantine RimSort.app`
@@ -68,20 +68,20 @@
 
 ### Setting up steamfiles module
 
-- You can setup this module by running pip install on the module
+- You can set up this module by running pip install on the module
   - `pip install -e submodules/steamfiles`
 
 ### Using SteamworksPy binaries
 
-- You can setup this module using the following commands:
+- You can set up this module using the following commands:
 
   - `cd SteamworksPy`
   - `pip install -r requirements.txt`
 
 - For RimSort to actually USE the SteamworksPy module, you need the compiled library for your platform, as well as the binaries from the steamworks SDK in the RimSort project root - in conjunction the python module included at: `SteamworksPy/steamworks`.
-  - Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in in each platform's respective Release.
+  - Repo maintainers will provide pre-built binaries for the `SteamworksPy` library, as well as the redistributables from the steamworks-sdk in-repo as well as in each platform's respective release.
   - On Linux, you will want to copy `SteamworksPy_*.so` (where \* is your CPU) to `SteamworksPy.so`
-  - On MacOS, you will want to copy `SteamworksPy_*.dylib` (where \* is your CPU) to `SteamworksPy.dylib`
+  - On macOS, you will want to copy `SteamworksPy_*.dylib` (where \* is your CPU) to `SteamworksPy.dylib`
 
 ### Building SteamworksPy from source
 
@@ -90,10 +90,10 @@ This is an _**OPTIONAL**_ step. You do not _**NEED**_ to do this - there are alr
 Reference: [SteamworksPy](https://philippj.github.io/SteamworksPy/)
 
 - On Linux, you need `g++`. It worked right out of the box for me on Ubuntu.
-- On MacOS, you need Xcode command line tools. Then, you can compile directly with the script (without a full Xcode install):
+- On macOS, you need Xcode command line tools. Then, you can compile directly with the script (without a full Xcode install):
 - On Windows, you need to get Visual Studio & Build Tools for Visual Studio:
   - [MSVC](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022)
-    - When you run the downloaded executable, it updates and runs the Visual Studio Installer. To install only the tools you need for C++ development, select the "Desktop development with C++" workload. Alternatively, just install VS Community 2022 with the standard loadset.
+    - When you run the downloaded executable, it updates and runs the Visual Studio Installer. To install only the tools you need for C++ development, select the "Desktop development with C++" workload. Alternatively, just install VS Community 2022 with the standard load set.
 
 Execute: `python -c "from distribute import build_steamworkspy; build_steamworkspy()"`
 
@@ -120,7 +120,7 @@ Execute: `python -c "from distribute import build_steamworkspy; build_steamworks
 
 2. Please submit Pull Requests which contain feature-specific changes only. PRs should not lump multiple changes into one thing. This so we can be more selective in discussion. This is a requirement, and deviation will cause PR to be closed.
 
-3. There are GitHub Issue templates available on RimSort repository. Bug Reports and Feature Requests are to be submitted there, and if there is consensus on request, it will become an "Implement ...." Issue. Please do not deviate from template and allow maintainers to modify Issue to include relevant tasks and title information once consensus is reached.
+3. There are GitHub Issue templates available on RimSort repository. Bug Reports and Feature Requests are to be submitted there, and if there is consensus on a request, it will become an "Implement ...." Issue. Please do not deviate from template and allow maintainers to modify the Issue to include relevant tasks and title information once consensus is reached.
 
    - Consensus = consensus between maintainers. That being said, we rely on your feedback, so you will have a say.
    - You are also welcome to fork this repository and make whatever changes you deem fit privately.
@@ -188,15 +188,15 @@ Please ensure if you have any feature request to check if there is already somet
 ### Misc Coding Style
 
 - The preferred Python formatter is: [ruff](https://docs.astral.sh/ruff/) (`pip install ruff`)
-  - Here is the Ruff extension for [VSCode](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)
-  - Note that Ruff replaces autosort, flake8 as well as black. If you have these make sure to disable them to prevent conflicts.
-- The preferred Docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
+  - Here is the Ruff extension for [VS Code](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)
+  - Note that Ruff replaces isort, flake8 as well as black. If you have these, make sure to disable them to prevent conflicts.
+- The preferred docstring format is: [Sphinx reST](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 - Type annotations should be added to function/method signatures.
   - Use Python 3.10+ standards. (Avoid importing Typing. [Pep604](https://peps.python.org/pep-0604/) instead of Optional)
-- We use [Mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
-  - Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VSCode/VSCodium!
+- We use [mypy](https://mypy.readthedocs.io/en/stable/) for static type checking.
+  - Grab [this extension](https://marketplace.visualstudio.com/items?itemName=matangover.mypy) for VS Code/VS Codium!
 - For quick setup, you can install some of the dependencies described above to automate your development:
   - `pip install -r requirements_develop.txt`
-- VSCode workspace settings are included
+- VS Code workspace settings are included
 - For shell scripts, we use [shfmt](https://github.com/mvdan/sh#shfmt)
-  - [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=mkhl.shfmt)
+  - [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=mkhl.shfmt)
