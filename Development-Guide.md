@@ -48,7 +48,8 @@
 - RimSort uses Python, and depends on several Python modules. You can install/view most of the above dependencies via `requirements.txt`. You can install them all at once by executing the command at the project root:
 
   - `pip install -r requirements.txt`
-  - Note that `requirements.txt`
+  - Note that `requirements.txt` does not include some dependencies such as steamfiles. These are included as submodules to the repository and need to be installed manually locally
+    - This will be done for you if using the `distribute.py` script
 
 - There are **steamfiles** and **SteamworksPy** dependencies can't be installed with just requirements.txt for various reasons
 
