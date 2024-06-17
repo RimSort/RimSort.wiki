@@ -16,7 +16,7 @@ RimSort preview for Windows users
 #### MacOS
 
 RimSort preview for Mac users
-<img alt="Macpreview" src="https://github.com/RimSort/RimSort/assets/102756485/e8a68314-c0f9-41f8-858b-743a8f396139">
+<img alt="Macpreview" src="https://github.com/RimSort/RimSort/assets/28567881/7731911b-cc7c-47c8-9c34-6f925fc5b188">
 
 - Open the app bundle: `RimSort.app`
   - Mac users should keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
