@@ -240,7 +240,3 @@ The order of mods within topolevels does not matter at all. However, RimSort's i
 > What does this algorithm guarantee?
 
 Assuming there are no conflicting load order rules, this algorithm guarantees a mathematically optimal ordering of the mods. Note that the resulting load order will often be significantly different from one produced by the RimPy algorithm; this is expected behavior, as the RimPy algorithm sorts mods in a completely different manner.
-
-#### Writing Your Own Algorithm
-
-This project is open source, so you can easily write and use your own sorting algorithm in the application. Sorting algorithms are contained in the [sort](./../sort/) folder. The existing algorithms are modularized to only need the dependency graph and the list of active mods as an input. Switching between different sorting algorithms is done programmatically in [main_content_panel](./../view/main_content_panel.py). On the UI, it is done by selecting the algorithm through the settings drop-down menu, configured in the [settings panel](./../panel/settings_panel.py).
