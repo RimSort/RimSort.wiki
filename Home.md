@@ -59,3 +59,7 @@ Here are answers/solutions to common questions/solutions
 ###### What is the Community Rules Database used for?
 
 - The Community Rules Database (Community Rules DB / CR DB) is used for getting RimSort to place mods in the correct load order. These rules are found and submitted by the community and then collected for shared use in the CR DB. You can contribute to the CR DB by submitting pull requests on GitHub. For details about the DB, see the [user guide](https://github.com/RimSort/RimSort/wiki/User-Guide#external-metadata).
+
+###### How do I enable Steam client integration features like `Open mod in Steam` if I have Steam installed?
+
+- Go to `Settings > Advanced > Enable Steam client integration` and check the checkbox.
