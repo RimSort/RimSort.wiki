@@ -37,6 +37,10 @@ RimSort preview for Linux users
 
 - Run the executable: `./RimSort`
 
+**Note:** Certain Linux distros may not have all the required system libraries for QT, the graphics library that RimSort uses. Namely, `xcb/libxcb`. If you get an error about loading these when attempting to launch RimSort, you will need to install one or the other. Even after installing the library, there may be additional files that are missing that need to be downloaded seperately. For example, `libxcb-cursor-dev`
+
+***
+
 ### Using RimSort
 
 RimSort by default will prompt you to configure game configuration paths. Outside of that, there is a default settings applied and you are free to configure as you like from the Settings Panel.
