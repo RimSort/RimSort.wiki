@@ -40,9 +40,15 @@ RimSort provides a number of essential mod-managing features, as well as some ad
 
 Here are answers/solutions to common questions/solutions
 
-###### macOS gatekeeper/Windows Defender tells me that RimSort is damaged/unsafe to run. Is this true?
+###### macOS gatekeeper/Windows Defender tells me that RimSort is damaged/unsafe to run/is malware!
 
-- No, RimSort is not malicious software. The reason why your antivirus may alert you is that RimSort is unsigned. That is, currently we are missing a special "seal of approval" from Apple and Microsoft, that this app is _not_ malware. For various reasons, the app hasn't been signed yet, but we will eventually sign it. One roadblock is the fact that it costs a yearly sum to sign apps on macOS. Mac users can, for now, use [this workaround](https://github.com/RimSort/RimSort/wiki/User-Guide#macos).
+- RimSort is not malware and is safe to use. You can safely override any AV (Anti-virus) detections.
+
+Unfortunately, because RimSort is compiled Python, it has a tendency to trigger false detections, especially for new releases. There are ways for us to mitigate these detections, but it requires expensive code signing certificates. If you are still unsure, you can scan the executable/files using virus total. Typically, there may be a few false detections, but the vast majority of scans will return negative. 
+
+For **_windows defender (WD)_** specifically, we tend to try and send samples to Microsoft to whitelist the RimSort release if there are any false detections. This process can still take at least a full day, and needs to be repeated every release. Thus, if WD is false flagging RimSort, we still appreciate a quick report, but it should be safe to override WD. 
+
+For **_macOS_,** we'd require a similar yet separate yearly fee to sign apps on macOS. Mac users can, for now, use [this workaround](https://github.com/RimSort/RimSort/wiki/User-Guide#macos). There is no solution for us on macOS other than paying Apple.
 
 ###### Where are game paths located?
 
