@@ -22,16 +22,21 @@ RimSort preview for Windows users
 RimSort preview for Mac users
 <img alt="Macpreview" src="https://github.com/RimSort/RimSort/assets/28567881/7731911b-cc7c-47c8-9c34-6f925fc5b188">
 
+Download the Darwin/MacOS release that matches your CPU architecture (ARM64 for Apple Silicon, i386 for Intel)
+
 - Open the app bundle: `RimSort.app`
-  - Mac users should keep in mind that Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web)
-    - This can cause issues when trying to run RimSort (or execute dependent libs)!
-    - You can circumvent this issue by using `xattr` command to manually whitelist:
+
+> [!IMPORTANT]
+> You may get an error saying that RimSort is "damaged" from Gatekeeper.
+> Apple has it's own Runtime Protection called [Gatekeeper](https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web) that can cause issues when trying to run RimSort (or execute dependent libs)!
+> You can circumvent this issue by using `xattr` command to manually whitelist:
       - `xattr -d com.apple.quarantine RimSort.app`
       - `xattr -d com.apple.quarantine libsteam_api.dylib`
-- If your Mac has M1/M2 Apple Silicon arm64 CPU...
-  - Don't enable watchdog when running the `i386` build through Rosetta 2.
-    - You should honestly just use the provided `arm` build as of August 2023 - courtesy of @jefferyharrell
-  - todds texture tool also does not currently (as of May 2023) support Mac M1/M2 arm64 CPU. It is not included in RimSort.
+> If you are for some reason trying to run the `i386` build on Apple silicon, don't enable watchdog when running the build through Rosetta
+  
+
+> [!NOTE] 
+> todds texture tool also does not currently (as of May 2023) support Apple silicon (Mac M1/M2 ARM64 CPU).
 
 #### Linux
 
