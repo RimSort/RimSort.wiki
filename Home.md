@@ -23,7 +23,7 @@ RimSort provides a number of essential mod-managing features, as well as some ad
   - Integration with [SteamworksPy](https://github.com/philippj/SteamworksPy)
     - This is used to interact with Steam client, as well as provide Steam API game launch
   - Log sharing to [0x0.st](http://0x0.st/)
-  - Mod list sharing with[Rentry.co](https://rentry.co/)
+  - Mod list sharing with [Rentry.co](https://rentry.co/)
   - [todds DDS encoder](https://github.com/joseasoler/todds)
     - Optimize your textures with 3 available presets
   - Steam Browser that allows you to download mods via SteamCMD, as well as Steam client
