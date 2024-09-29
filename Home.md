@@ -6,7 +6,7 @@ For more information on how to run and generally use RimSort, check out the [Use
 
 RimSort provides a number of essential mod-managing features, as well as some additional integrations with external tools.
 > [!TIP]
-> Get the pre-built releases for your OS from the [releases page!](https://github.com/RimSort/RimSort/releases) Don't download from from `Code > Download ZIP` as that only downloads the unbuilt source code.
+> Get the pre-built releases for your OS from the [releases page!](https://github.com/RimSort/RimSort/releases) Don't download from from `Code > Download ZIP` unless you know what you are doing as that only downloads the unbuilt source code.
 
 ## Core features:
 - Automatically sort mod lists with rules derived from mod data, community-submitted rules, and Steam data
