@@ -1,12 +1,16 @@
 ## User Guide
 
 ### Downloading a Release
+> [!IMPORTANT]
+> Most users should be utilizing [pre-built releases](https://github.com/RimSort/RimSort/releases) and not downloading the repository code from `Code > Download ZIP`. This option downloads the source code which is not compiled. You only need the source code if you plan on contributing, building RimSort yourself, or running RimSort via a Python interpreter.
 
 [Releases can be found here.](https://github.com/RimSort/RimSort/releases)
 
-This is an open-source project so feel free to build it yourself! Check out the [Development Guide here.](https://github.com/RimSort/RimSort/wiki/Development-Guide)
+This is an open-source project, so feel free to build it yourself! Check out the [Development Guide here.](https://github.com/RimSort/RimSort/wiki/Development-Guide)
 
 #### Windows
+> [!IMPORTANT] 
+> On Windows, the executable RimSort.exe may sometimes be incorrectly flagged by your anti-virus solution such as Windows Defender and deleted. Unfortunately this is a side effect of using Nuikta to compile a Python program into an easy to distribute executable, and not signing it. Signing the release costs a significant amount of money and is a re-occuring cost which is infeasible for us. It is safe to override your anti-virus to allow RimSort. If you are unsure about this, feel free to scan the executable using [Virus Total](https://www.virustotal.com/gui/) which will give you the opinion of multiple anti-virus solutions and then form your own opinion.
 
 - Run the executable: `RimSort.exe`
 
@@ -37,7 +41,8 @@ RimSort preview for Linux users
 
 - Run the executable: `./RimSort`
 
-**Note:** Certain Linux distros may not have all the required system libraries for QT, the graphics library that RimSort uses. Namely, `xcb/libxcb`. If you get an error about loading these when attempting to launch RimSort, you will need to install one or the other. Even after installing the library, there may be additional files that are missing that need to be downloaded seperately. For example, `libxcb-cursor-dev`
+> [!NOTE]
+> Certain Linux distros may not have all the required shared libraries for QT, the graphics library that RimSort uses. Namely, `xcb/libxcb`. If you get an error about loading these when attempting to launch RimSort, you will need to install one or the other. Even after installing the library, there may be additional files that are missing that need to be downloaded seperately. For example, `libxcb-cursor-dev`
 
 ***
 
