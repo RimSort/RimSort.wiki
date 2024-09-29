@@ -49,6 +49,8 @@ RimSort preview for Linux users
 > [!NOTE]
 > Certain Linux distros may not have all the required shared libraries for QT, the graphics library that RimSort uses. Namely, `xcb/libxcb`. If you get an error about loading these when attempting to launch RimSort, you will need to install one or the other. Even after installing the library, there may be additional files that are missing that need to be downloaded seperately. For example, `libxcb-cursor-dev`
 
+> [!NOTE]
+> Take note of the Kernel version of your Linux distribution and compare it against the Kernel versions that our pre-built releases target. If you have a mistmatch, you may get a version mismatch error for shared libraries like glibc. If none of our offered pre-built releases work for you, you may need to build RimSort yourself from the soruce code.
 ***
 
 ### Using RimSort
