@@ -34,7 +34,7 @@ RimSort provides a number of essential mod-managing features, as well as some ad
     - Tools to compare, merge, and publish databases using this tool
   - Support for creating additional sorting modes (in code)
     - "Alphabetical" sorting algorithm
-    - "Topological" sorting algorithm
+    - "Topological" sorting algorithm (Default as of v1.0.10)
 
 ## Frequently Asked Questions
 
