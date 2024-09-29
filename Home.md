@@ -5,9 +5,10 @@ RimSort is currently under active development. Contributors are welcome! If you 
 For more information on how to run and generally use RimSort, check out the [User Guide](https://github.com/oceancabbage/RimSort/wiki/User-Guide).
 
 RimSort provides a number of essential mod-managing features, as well as some additional integrations with external tools.
+> [!TIP]
+> Get the pre-built releases for your OS from the [releases page!](https://github.com/RimSort/RimSort/releases) Don't download from from `Code > Download ZIP` as that only downloads the unbuilt source code.
 
 ## Core features:
-
 - Automatically sort mod lists with rules derived from mod data, community-submitted rules, and Steam data
 - Clicking on a mod displays detailed information in the mod info panel
 - Drag and drop mods between an Active and Inactive mods list to enable/disable/rearrange mods
