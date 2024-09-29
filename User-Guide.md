@@ -2,7 +2,7 @@
 
 ### Downloading a Release
 > [!IMPORTANT]
-> Most users should be utilizing [pre-built releases](https://github.com/RimSort/RimSort/releases) and not downloading the repository code from `Code > Download ZIP`. This option downloads the source code which is not compiled. You only need the source code if you plan on contributing, building RimSort yourself, or running RimSort via a Python interpreter.
+> Most users should be utilizing [pre-built releases](https://github.com/RimSort/RimSort/releases) and **_not_** downloading the repository code from `Code > Download ZIP`. This option downloads the source code which is not compiled. You only need the source code if you plan on contributing, building RimSort yourself, or running RimSort via a Python interpreter.
 
 [Releases can be found here.](https://github.com/RimSort/RimSort/releases)
 
